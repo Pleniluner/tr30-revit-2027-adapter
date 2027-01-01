@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- Override with -p:RevitInstallDir="D:\Path\To\Revit 2027" if Revit is installed elsewhere. -->
+    <RevitInstallDir Condition="'$(RevitInstallDir)' == ''">C:\Program Files\Autodesk\Revit 2027</RevitInstallDir>
+  </PropertyGroup>
+</Project>

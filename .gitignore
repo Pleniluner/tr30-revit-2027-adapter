@@ -1,0 +1,26 @@
+# Build output
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Never commit proprietary binaries, models, logs or local backups
+*.dll
+*.exe
+*.pdb
+*.rvt
+*.rte
+*.rfa
+*.log
+*.bak
+*.lnk
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.7z
+
+# Local verification add-in output
+revit-verify.log
+tr30-2027-test*.rvt
